@@ -1,4 +1,4 @@
-Sahana G N, 
+Sahana G N, <br>
     Java Backend Developer
 <p align="center">
 
